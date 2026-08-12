@@ -1,0 +1,19 @@
+# Local uploaded files
+uploads/*
+
+# Keep the uploads folder
+!uploads/.gitkeep
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
